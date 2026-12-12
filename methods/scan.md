@@ -15,12 +15,12 @@ A human-centric decision-making framework for task assignment with Generative AI
 
 SCAN extends Vygotsky's Zone of Proximal Development by adding a third dimension: "Known to GenAI." This creates four proposed sub-zones; the risk labels are hypotheses, not measured probabilities:
 
-| Zone | Description | Risk Level |
-|------|-------------|------------|
-| **S (Substitute)** | Unknown to learner + Known to AI. Tempts automation. | High offloading/sycophancy |
-| **C (Complement)** | Known to learner + Known to AI. Enables collaboration. | Low offloading/sycophancy |
-| **A (Aid)** | Partial knowledge + Known to AI. Supports augmentation. | Medium offloading/sycophancy |
-| **N (Non-negotiable)** | Unknown to AI OR requires human judgment. Must stay human-led. | N/A |
+| Zone                   | Description                                                    | Risk Level                   |
+| ---------------------- | -------------------------------------------------------------- | ---------------------------- |
+| **S (Substitute)**     | Unknown to learner + Known to AI. Tempts automation.           | High offloading/sycophancy   |
+| **A (Aid)**            | Partial knowledge + Known to AI. Supports augmentation.        | Medium offloading/sycophancy |
+| **C (Complement)**     | Known to learner + Known to AI. Enables collaboration.         | Low offloading/sycophancy    |
+| **N (Non-negotiable)** | Unknown to AI OR requires human judgment. Must stay human-led. | N/A                          |
 
 ## Key Mechanism
 
